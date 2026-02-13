@@ -1,0 +1,107 @@
+{
+  "P001": {
+    "id": "P001",
+    "name": "Aarav Sharma",
+    "gender": "Male",
+    "age": 29,
+    "city": "Delhi",
+    "height_cm": 175,
+    "weight_kg": 72,
+    "bmi": 23.5,
+    "bmi_category": "Normal",
+    "blood_group": "O+",
+    "verdict": "Healthy",
+    "conditions": [],
+    "smoker": false,
+    "last_checkup": "2025-01-12",
+    "contact_details": {
+      "phone": "+91-9876543210",
+      "email": "aarav.sharma@example.com",
+      "emergency_contact": "+91-9123456780"
+    }
+  },
+  "P002": {
+    "id": "P002",
+    "name": "Neha Verma",
+    "gender": "Female",
+    "age": 34,
+    "city": "Mumbai",
+    "height_cm": 162,
+    "weight_kg": 78,
+    "bmi": 29.7,
+    "bmi_category": "Overweight",
+    "blood_group": "A+",
+    "verdict": "Weight management advised",
+    "conditions": ["Hypertension"],
+    "smoker": false,
+    "last_checkup": "2024-12-03",
+    "contact_details": {
+      "phone": "+91-9988776655",
+      "email": "neha.verma@example.com",
+      "emergency_contact": "+91-9112233445"
+    }
+  },
+  "P003": {
+    "id": "P003",
+    "name": "Rohan Mehta",
+    "gender": "Male",
+    "age": 41,
+    "city": "Ahmedabad",
+    "height_cm": 170,
+    "weight_kg": 92,
+    "bmi": 31.8,
+    "bmi_category": "Obese",
+    "blood_group": "B+",
+    "verdict": "High risk – lifestyle changes required",
+    "conditions": ["Type 2 Diabetes"],
+    "smoker": true,
+    "last_checkup": "2025-01-25",
+    "contact_details": {
+      "phone": "+91-9090909090",
+      "email": "rohan.mehta@example.com",
+      "emergency_contact": "+91-9333444555"
+    }
+  },
+  "P004": {
+    "id": "P004",
+    "name": "Sneha Iyer",
+    "gender": "Female",
+    "age": 26,
+    "city": "Bengaluru",
+    "height_cm": 168,
+    "weight_kg": 55,
+    "bmi": 19.5,
+    "bmi_category": "Normal",
+    "blood_group": "AB+",
+    "verdict": "Healthy",
+    "conditions": [],
+    "smoker": false,
+    "last_checkup": "2025-02-01",
+    "contact_details": {
+      "phone": "+91-9555666777",
+      "email": "sneha.iyer@example.com",
+      "emergency_contact": "+91-9444555666"
+    }
+  },
+  "P005": {
+    "id": "P005",
+    "name": "Vikram Singh",
+    "gender": "Male",
+    "age": 52,
+    "city": "Jaipur",
+    "height_cm": 172,
+    "weight_kg": 85,
+    "bmi": 28.7,
+    "bmi_category": "Overweight",
+    "blood_group": "O-",
+    "verdict": "Cardiac screening recommended",
+    "conditions": ["High Cholesterol"],
+    "smoker": true,
+    "last_checkup": "2024-11-18",
+    "contact_details": {
+      "phone": "+91-9887766554",
+      "email": "vikram.singh@example.com",
+      "emergency_contact": "+91-9001122334"
+    }
+  }
+}

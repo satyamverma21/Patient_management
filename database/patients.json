@@ -1,0 +1,81 @@
+{
+  "P001": {
+    "name": "Alice Johnson",
+    "age": 28,
+    "city": "New York",
+    "gender": "Female",
+    "height": 1.654,
+    "weight": 60.2
+  },
+  "P002": {
+    "name": "Brian Smith",
+    "age": 34,
+    "city": "Chicago",
+    "gender": "Male",
+    "height": 1.786,
+    "weight": 82.5
+  },
+  "P003": {
+    "name": "Clara Nguyen",
+    "age": 25,
+    "city": "San Jose",
+    "gender": "Female",
+    "height": 1.602,
+    "weight": 54.8
+  },
+  "P004": {
+    "name": "Daniel Rodriguez",
+    "age": 41,
+    "city": "Houston",
+    "gender": "male",
+    "height": 1.72,
+    "weight": 77.3
+  },
+  "P005": {
+    "name": "Emily Carter",
+    "age": 30,
+    "city": "Seattle",
+    "gender": "female",
+    "height": 1.689,
+    "weight": 63.1
+  },
+  "P006": {
+    "name": "Farhan Ali",
+    "age": 36,
+    "city": "San Francisco",
+    "gender": "Male",
+    "height": 1.755,
+    "weight": 70.4
+  },
+  "P007": {
+    "name": "Old man",
+    "age": 61,
+    "city": "San Francisco",
+    "gender": "Male",
+    "height": 1.755,
+    "weight": 120.4,
+    "emergency_contact": "1112223334"
+  },
+  "P008": {
+    "name": "satyam old",
+    "age": 111,
+    "city": "bsr",
+    "gender": "Male",
+    "height": 1.0,
+    "weight": 1.0,
+    "emergency_contact": "1231231231",
+    "bmi": 1.0,
+    "verdict": "UnderWeight"
+  },
+  "P111": {
+    "name": "male",
+    "age": 11,
+    "city": "bsr",
+    "gender": "Male",
+    "height": 1.0,
+    "weight": 1.0,
+    "emergency_contact": "1231231231",
+    "bmi": 1.0,
+    "verdict": "UnderWeight"
+  }
+}
